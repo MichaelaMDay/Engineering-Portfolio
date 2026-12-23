@@ -1,9 +1,12 @@
 maze-robot-1.jpg
 maze-robot-2.jpg
-new-project-2-1.jpg
-new-project-2-2.jpg
-new-project-3-1.jpg
-new-project-3-2.jpg
+maze-robot-3.jpg
+lift-project-1.jpg
+lift-project-2.jpg
+fishing-game-1.jpg
+fishing-game-2.jpg
+fishing-game-3.jpg
+maze-robot-code.pdf
 assistive-technology-dog-treat-dispenser-1.jpg
 assistive-technology-dog-treat-dispenser-2.jpg
 assistive-technology-dog-treat-dispenser-3.jpg
